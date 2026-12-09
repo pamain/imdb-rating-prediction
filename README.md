@@ -1,6 +1,6 @@
 # Predicting IMDb Ratings from Film Characteristics
 
-Author: Paul Macharia
+Author: Maina Macharia
 
 ## Business question
 
